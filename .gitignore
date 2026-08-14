@@ -1,0 +1,34 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node (if using build tools)
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Browser extensions
+.cache/
+
+# OS
+Thumbs.db
+.Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Never commit API keys!
+config.js.backup
+*.key

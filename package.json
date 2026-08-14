@@ -1,0 +1,33 @@
+{
+  "name": "medbot",
+  "version": "1.0.0",
+  "description": "MediBot - AI-Powered Medical Chatbot Assistant",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server",
+    "dev": "npx http-server -p 8000 -c-1",
+    "serve": "npx http-server -p 8080"
+  },
+  "keywords": [
+    "medical",
+    "chatbot",
+    "healthcare",
+    "ai",
+    "gemini",
+    "assistant"
+  ],
+  "author": "MediBot Team",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/medbot.git"
+  },
+  "homepage": "https://github.com/yourusername/medbot#readme",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}
